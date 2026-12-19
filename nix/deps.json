@@ -26,6 +26,11 @@
   },
   {
     "pname": "FSharp.Core",
+    "version": "11.0.101",
+    "hash": "sha256-bBQ8ak4ATjILoU68RhtWjGDa6w/No+uNjlz6FCdrmqE="
+  },
+  {
+    "pname": "FSharp.Core",
     "version": "8.0.100",
     "hash": "sha256-FCjhq+W603ibz9XAA9iH5K6gJhX02/pMHyge6dHb4xs="
   },
