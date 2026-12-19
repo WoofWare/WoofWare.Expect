@@ -17,7 +17,10 @@
         config.allowUnfree = true;
       };
       pname = "WoofWare.Expect";
-      dotnet-sdk = pkgs.dotnetCorePackages.sdk_10_0;
+      dotnet-sdk = pkgs.dotnetCorePackages.combinePackages [
+        pkgs.dotnetCorePackages.sdk_11_0
+        pkgs.dotnetCorePackages.sdk_10_0
+      ];
       dotnet-runtime = pkgs.dotnetCorePackages.runtime_10_0;
       version = "0.1";
       dotnetTool = dllOverride: toolName: toolVersion: hash:
